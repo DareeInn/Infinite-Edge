@@ -1,0 +1,5 @@
+temp=60.1'C
+throttled=0xd0000
+BENCH_EXIT_CODE=0
+temp=74.1'C
+throttled=0xd0005

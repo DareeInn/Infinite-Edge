@@ -1,0 +1,13 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.DS_Store
+models/
+*.gguf
+*.mov
+*.mp4
+*.zip
+.env
+.env.*
+pi_backup*/
